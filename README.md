@@ -23,8 +23,6 @@ I'm an undergraduate student with experience in vulnerability analysis and detec
 
 ## 🥇 Awards
 
-<details open>
-<summary><b>Click to expand/collapse</b></summary>
 
 | Competition | Award | Project |
 |---|---|---|
@@ -33,7 +31,6 @@ I'm an undergraduate student with experience in vulnerability analysis and detec
 | **대구대학교 공학제** | 우수상 | 오픈소스 소프트웨어 공급망 위협 분석 |
 | **SW파일럿** | 장려상 | AI 기반 동적 교통 신호 제어 시스템 |
 
-</details>
 
 ---
 
